@@ -51,4 +51,5 @@ A section with more complex nesting of itemize fails when a second `itemize` is 
 
 # Testing pandoc version 3
 
-Version 3 of pandoc seems to do a better job and uses a description tag in the resulting  
+Version 3 of pandoc seems to do a better job and uses a description tag in the resulting .
+However testing the conversion of `gettingStarted.tex` results in sections disappearing.
