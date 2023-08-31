@@ -34,15 +34,16 @@ markdown_mmd (MultiMarkdown),
 
 # More tests of pandoc conversion
 
-  $ pandoc --version
-  pandoc 2.0.6
-  Compiled with pandoc-types 1.17.3, texmath 0.10.1, skylighting 0.5.0.1
-  Default user data directory: /home/rjq35657/.pandoc
-  Copyright (C) 2006-2017 John MacFarlane
-  Web:  http://pandoc.org
-  This is free software; see the source for copying conditions.
-  There is no warranty, not even for merchantability or fitness
-  for a particular purpose.
+    $ pandoc --version
+    pandoc 2.0.6
+    Compiled with pandoc-types 1.17.3, texmath 0.10.1, skylighting 0.5.0.1
+    Default user data directory: /home/rjq35657/.pandoc
+    Copyright (C) 2006-2017 John MacFarlane
+    Web:  http://pandoc.org
+    This is free software; see the source for copying conditions.
+    There is no warranty, not even for merchantability or fitness
+    for a particular purpose.
+
 
 A simple document with a nested itemize list converted okay.
 A section with more complex nesting of itemize fails when a second `itemize` is nested in 
