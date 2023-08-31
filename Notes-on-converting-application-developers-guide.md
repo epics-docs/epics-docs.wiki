@@ -48,3 +48,7 @@ markdown_mmd (MultiMarkdown),
 A simple document with a nested itemize list converted okay.
 A section with more complex nesting of itemize fails when a second `itemize` is nested in 
 `description`
+
+# Testing pandoc version 3
+
+Version 3 of pandoc seems to do a better job and uses a description tag in the resulting  
