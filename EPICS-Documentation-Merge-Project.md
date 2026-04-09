@@ -28,7 +28,7 @@ We have to decide on how to structure the general documentation into the file st
 
 We have to decide how a possible migration might look like and prepare/update the contribution guidelines accordingly. We might want to host a dedicated documentathon focusing on this project.
 
-## List of related GitHub issues
+# List of related GitHub issues
 
 - [epics-base#783](https://github.com/epics-base/epics-base/issues/783) (PR: [epics-base#814](https://github.com/epics-base/epics-base/pull/814) )
 - [epics-base#808](https://github.com/epics-base/epics-base/pull/808)
