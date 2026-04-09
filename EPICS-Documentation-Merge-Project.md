@@ -1,11 +1,44 @@
-**THIS PAGE IS CURRENTLY WORK IN PROGRESS**
-
 # Overview
 
 The official EPICS documentation is available at [docs.epics-controls.org](https://docs.epics-controls.org/). This is generated via a the [ epics-docs RTD project](https://app.readthedocs.org/projects/epics/). In addition to that, the [epics-base project](https://github.com/epics-base/epics-base) has a separate documentation and workflow for its documentation via another readthedocs pipeline: [ EPICS Base RTD project](https://app.readthedocs.org/projects/epics-base/).
 
 For publication, the EPICS base documentation is organized as a RTD sub-project and is published to [docs.epics-controls.org/projects/base/](https://docs.epics-controls.org/projects/base/).
 
+# Issues with the current Structure
 
+With the current structure there are some issues:
+
+- [Maintance] There are two similar, but independent CI pipelines for building each project which both have to be maintained
+- [Contributor] It is not always easy to understand which project one has to contribute to
+- [Contributor] The contribution guidelines for epics-base specifically in regards to documentations are not well-defined / non-existent
+- [User] Each project has its own navigation bar, which looks different and has a different structure
+- [User] It is not clear to the user which link will lead to which documentation source
+- [User] Once the user is in the epics-base sub-project space the navigating back to the main docs and/or directly to another topic is not straightforward
+- [All] The documentation projects have independent release pipelines. Versioning the EPICS Docs project based on the EPICS base version is not possible, while the EPICS base project has its own feature of how to mark new and/or unlreased additions
+
+# Path Forward
 
 During the [EPICS Codathon in Februray 2026 at Diamond](https://github.com/epics-base/epics-base/wiki/2026-EPICS-Codeathon-and-Documentathon-hosted-by-Diamond) we decided to migrate/merge the EPICS documentation from the epics-docs project into the [epics-base project](https://github.com/epics-base/epics-base).
+
+## Structure
+
+We have to decide on how to structure the general documentation into the file structure of the epics-base project. We probably want to also directly start of with a file structure more closly following the [Diataxis](https://diataxis.fr) method and the approach applied to some of the [Phoebus services documentation rework](https://docs.google.com/document/d/10oipk7mUnPIMryraRGQpPgFCsdGvfIuPCNlf4ueU-sc/edit?tab=t.0#heading=h.473y7nvoa581).
+
+## Migration Plan
+
+We have to decide how a possible migration might look like and prepare/update the contribution guidelines accordingly. We might want to host a dedicated documentathon focusing on this project.
+
+## List of related GitHub issues
+
+- [epics-base#783](https://github.com/epics-base/epics-base/issues/783) (PR: [epics-base#814](https://github.com/epics-base/epics-base/pull/814) )
+- [epics-base#808](https://github.com/epics-base/epics-base/pull/808)
+- [epics-docs#117](https://github.com/epics-docs/epics-docs/issues/177)
+- [epics-docs#148](https://github.com/epics-docs/epics-docs/issues/148)
+- [epics-docs#167](https://github.com/epics-docs/epics-docs/issues/167)
+- [epics-docs#158](https://github.com/epics-docs/epics-docs/issues/158)
+- [epics-docs#24](https://github.com/epics-docs/epics-docs/issues/24)
+- [epics-docs#160](https://github.com/epics-docs/epics-docs/issues/160)
+- [epics-docs#123](https://github.com/epics-docs/epics-docs/issues/123)
+- [epics-docs#150](https://github.com/epics-docs/epics-docs/issues/150)
+- [epics-docs#165](https://github.com/epics-docs/epics-docs/issues/165)
+
