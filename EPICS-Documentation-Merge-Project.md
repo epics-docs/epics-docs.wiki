@@ -32,7 +32,7 @@ We have to decide how a possible migration might look like and prepare/update th
 
 - [epics-base#783](https://github.com/epics-base/epics-base/issues/783) (PR: [epics-base#814](https://github.com/epics-base/epics-base/pull/814) )
 - [epics-base#808](https://github.com/epics-base/epics-base/pull/808)
-- [epics-docs#117](https://github.com/epics-docs/epics-docs/issues/177)
+- [epics-docs#177](https://github.com/epics-docs/epics-docs/issues/177)
 - [epics-docs#148](https://github.com/epics-docs/epics-docs/issues/148)
 - [epics-docs#167](https://github.com/epics-docs/epics-docs/issues/167)
 - [epics-docs#158](https://github.com/epics-docs/epics-docs/issues/158)
