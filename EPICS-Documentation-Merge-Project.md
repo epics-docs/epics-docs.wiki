@@ -37,9 +37,6 @@ We have to decide how a possible migration might look like and prepare/update th
 - [epics-docs#167](https://github.com/epics-docs/epics-docs/issues/167)
 - [epics-docs#158](https://github.com/epics-docs/epics-docs/issues/158)
 - [epics-docs#24](https://github.com/epics-docs/epics-docs/issues/24)
-
-Closed issues but still useful to be aware of:
-
 - [epics-docs#160](https://github.com/epics-docs/epics-docs/issues/160)
 - [epics-docs#123](https://github.com/epics-docs/epics-docs/issues/123)
 - [epics-docs#150](https://github.com/epics-docs/epics-docs/issues/150)
