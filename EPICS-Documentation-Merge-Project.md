@@ -4,6 +4,8 @@ The official EPICS documentation is available at [docs.epics-controls.org](https
 
 For publication, the EPICS base documentation is organized as a RTD sub-project and is published to [docs.epics-controls.org/projects/base/](https://docs.epics-controls.org/projects/base/).
 
+We track this also as a [GitHub project](https://github.com/orgs/epics-docs/projects/1).
+
 ## Issues with the current Structure
 
 With the current structure there are some issues:
@@ -28,20 +30,16 @@ We have to decide on how to structure the general documentation into the file st
 
 We have to decide how a possible migration might look like and prepare/update the contribution guidelines accordingly. We might want to host a dedicated documentathon focusing on this project.
 
-## List of related issues
+## List of related issues / GitHub project page
+
+We track this as a [GitHub project](https://github.com/orgs/epics-docs/projects/1)
+
+Internal issues are directly linked there, also check the "done" section for related discussions.
+
+Related issues from the epics-base repo:
 
 - [epics-base#783](https://github.com/epics-base/epics-base/issues/783) (PR: [epics-base#814](https://github.com/epics-base/epics-base/pull/814) )
 - [epics-base#808](https://github.com/epics-base/epics-base/pull/808)
-- [epics-docs#177](https://github.com/epics-docs/epics-docs/issues/177)
-- [epics-docs#148](https://github.com/epics-docs/epics-docs/issues/148)
-- [epics-docs#167](https://github.com/epics-docs/epics-docs/issues/167)
-- [epics-docs#158](https://github.com/epics-docs/epics-docs/issues/158)
-- [epics-docs#24](https://github.com/epics-docs/epics-docs/issues/24)
-- [epics-docs#160](https://github.com/epics-docs/epics-docs/issues/160)
-- [epics-docs#123](https://github.com/epics-docs/epics-docs/issues/123)
-- [epics-docs#150](https://github.com/epics-docs/epics-docs/issues/150)
-- [epics-docs#165](https://github.com/epics-docs/epics-docs/issues/165)
-- [Notes on converting Application Developer Guides](https://github.com/epics-docs/epics-docs/wiki/Notes-on-converting-application-developers-guide)
 
 # Meetings
 
